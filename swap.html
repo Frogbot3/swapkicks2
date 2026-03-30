@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWAPKICKS | Premium Footwear</title>
+    <!-- Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&display=swap" rel="stylesheet">
+    <!-- Ionicons for modern icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-left">
+            <div class="hamburger" id="hamburger-btn">
+                <ion-icon name="menu-outline"></ion-icon>
+            </div>
+            <a href="#" class="logo-container">
+                <img src="image store/logo and brand name.png" alt="SWAPKICKS Logo" class="brand-logo">
+            </a>
+        </div>
+        <nav class="nav-center">
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#men" class="highlight">Men's Collection</a></li>
+            </ul>
+        </nav>
+        <div class="nav-right">
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
+                <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
+            </button>
+            <a href="#" class="icon-btn cart-btn">
+                <ion-icon name="cart-outline"></ion-icon>
+                <span class="cart-badge">0</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <button id="close-menu" class="close-btn"><ion-icon name="close-outline"></ion-icon></button>
+        <ul class="mobile-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#men">Men's Collection</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- Hero Section Designed "Like Logo" -->
+        <section class="mega-hero" id="hero-section">
+            <div class="hero-bg-text marquee">
+                <span>SWAPKICKS SWAPKICKS SWAPKICKS</span>
+            </div>
+            <div class="hero-bg-text marquee marquee-reverse">
+                <span>SWAPKICKS SWAPKICKS SWAPKICKS</span>
+            </div>
+            
+            <div class="mega-logo-container" id="mega-logo-container">
+                <img src="image store/logo and brand name.png" alt="SWAPKICKS Mega Logo" class="mega-logo" id="mega-logo">
+            </div>
+            
+            <div class="scroll-indicator">
+                <p>EXPLORE MEN'S</p>
+                <ion-icon name="chevron-down-outline" class="bounce"></ion-icon>
+            </div>
+        </section>
+
+        <!-- Dynamic Men's Collection -->
+        <section class="products-section" id="men">
+            <div class="section-header fade-in">
+                <h2>MEN'S <span class="text-gradient">COLLECTION</span></h2>
+                <div class="badge-count" id="product-count">Loading...</div>
+            </div>
+            
+            <div class="product-grid" id="dynamic-grid">
+                <!-- Images will be injected here via main.js -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="modern-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="image store/logo and brand name.png" alt="SWAPKICKS" class="footer-logo">
+                <p>The ultimate destination for premium, stylish, and futuristic footwear. Elevate your kicks game with our curated collections.</p>
+                <div class="socials">
+                    <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SWAPKICKS. All rights reserved.</p>
+            <p>Designed for absolute impact.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
